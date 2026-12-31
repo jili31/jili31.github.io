@@ -19,16 +19,6 @@ This site includes:
 - CSS3 (custom styling, no frameworks)
 - Hosted on [GitHub Pages](https://pages.github.com/)
 
-## Running Locally
-
-To view or edit this site on your own machine:
-
-1. Clone the repo:
-   ```
-   git clone https://github.com/jili31/jili31.github.io.git
-   ```
-2. Open `index.html` in any web browser to preview it.
-3. Edit `index.html` in any text editor (VS Code recommended) to make changes.
 
 ## Contact
 
